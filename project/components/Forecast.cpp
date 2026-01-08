@@ -207,7 +207,7 @@ WidgetContainer& AddForecastDay(WidgetContainer& tile, const std::string& day,
         .setSource(&wi_celsius)
         .setGridCell(1, 4, 1, 1, LV_GRID_ALIGN_CENTER, LV_GRID_ALIGN_START);
     container.addLabel()
-        .setText(std::to_string(forecast.probability_of_precipitation) + "%")
+        .setText(std::to_string(forecast.relative_humidity) + "%")
         .setFont(&lv_font_montserrat_32)
         .setGridCell(2, 3, 1, 1, LV_GRID_ALIGN_CENTER, LV_GRID_ALIGN_END);
     container.addImage()
