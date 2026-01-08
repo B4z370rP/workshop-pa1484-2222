@@ -346,12 +346,12 @@ void Settings::constructUI(Tile* gui) {
     .setGridCell(2, 1).setWidth(370);
 
     gui->addButton()
-    .setBtnText("  Set Defaults  ")
+    .setBtnText(" Set the Defaults ")
     .setGridCell(3, 1, 1, 1, LV_GRID_ALIGN_END, LV_GRID_ALIGN_START)
     .addEventCallback(set_default, LV_EVENT_CLICKED, this);
     
     gui->addButton()
-    .setBtnText("Reset Defaults")
+    .setBtnText("Reset to Defaults")
     .setGridCell(4, 1, 1, 1, LV_GRID_ALIGN_END, LV_GRID_ALIGN_START).setPos(20, 0)
     .addEventCallback(reset_defaults, LV_EVENT_CLICKED, this);
 
